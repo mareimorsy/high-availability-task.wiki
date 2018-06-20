@@ -1,4 +1,5 @@
-# Welcome to the high-availability-task wiki!
+# High Availability Task!
+
 ## Installation
 * Download the project
 ```
