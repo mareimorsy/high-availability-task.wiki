@@ -27,7 +27,7 @@ ATTENTION : please don't execute the following command on your local machine
 docker run -d -p 9000:9000 -p 9001:9001 -v ~/app:/app mareimorsy/node:6.10.3 node /app/server.js
 ```
 
-* haproxy image is configured to forward the requests from `192.168.33.20:1337` to `192.168.33.20:9000` and `192.168.33.20:9001` ... It works properly on Firefox! :D ... just visit 
+* haproxy image is configured to forward the requests from `192.168.33.20:90` to `192.168.33.20:9000` and `192.168.33.20:9001` ... It works properly on Firefox! :D ... just visit 
 
 http://192.168.33.20:90
 
